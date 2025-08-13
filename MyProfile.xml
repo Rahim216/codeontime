@@ -1,0 +1,253 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<dataController name="MyProfile" conflictDetection="overwriteChanges" label="MyProfile" connectionStringName="TaskManger" xmlns="urn:schemas-codeontime-com:data-aquarium">
+  <commands />
+  <fields>
+    <field name="UserID" type="Int32" allowNulls="false" isPrimaryKey="true" label="User#" readOnly="true" />
+    <field name="EmployeeNo" type="Int64" label="Employee No" showInSummary="true" />
+    <field name="UserName" type="String" allowNulls="false" label="User Name" length="120" showInSummary="true" />
+    <field name="FullName" type="String" allowNulls="false" label="Full Name" length="150" showInSummary="true" />
+    <field name="Password" type="String" allowNulls="false" label="Password" length="100" />
+    <field name="DecPass" type="String" label="Dec Pass" length="50" showInSummary="true" />
+    <field name="Email" type="String" label="Email" length="100" showInSummary="true" />
+    <field name="Contact_Number" type="Decimal" label="Contact Number" />
+    <field name="Joining_Date" type="DateTime" label="Joining Date" />
+    <field name="Emp_Position" type="String" label="Emp Position" length="50" />
+    <field name="Latitude" type="Decimal" label="Latitude" />
+    <field name="Longitude" type="Decimal" label="Longitude" />
+    <field name="CreatedBy" type="String" label="Created By" length="120" />
+    <field name="CreatedDatetime" type="DateTime" label="Created Datetime" />
+    <field name="UpdatedBy" type="String" label="Updated By" length="120" />
+    <field name="UpdatedDatetime" type="DateTime" label="Updated Datetime" />
+    <field name="FromDate" type="DateTime" label="From Date" />
+    <field name="ToDate" type="DateTime" label="To Date" />
+    <field name="DocType" type="Int32" label="Doc Type" />
+    <field name="IsActive" type="Int32" label="Is Active" />
+    <field name="Photo" type="String" allowQBE="false" allowSorting="false" label="Photo" />
+    <field name="PhotoFileName" type="String" label="Photo File Name" length="150" />
+    <field name="PhotoContentType" type="String" label="Photo Content Type" length="150" />
+    <field name="PhotoLength" type="Int32" label="Photo Length" />
+    <field name="UpdatePassYN" type="Int32" label="Update Pass YN" />
+    <field name="GroupID" type="Int64" label="Group#" />
+    <field name="RoleGroup_Name" type="String" label="Role Group Name" length="150" />
+    <field name="OldPassword" type="String" label="Old Password" length="100" />
+    <field name="OldDecPassword" type="String" label="Old Dec Password" length="100" />
+    <field name="UID" type="Int32" label="Uid" />
+    <field name="TaskStatus" type="String" label="Task Status" length="50" />
+    <field name="Current_Rating" type="String" label="Current Rating" length="50" />
+    <field name="Hourly_Rating" type="Int64" label="Hourly Rating" />
+    <field name="ProjID" type="Int32" label="Proj#" />
+    <field name="Other_Expences" type="Int32" label="Other Expences" />
+    <field name="Customer_Name" type="String" label="Customer Name" length="150" />
+    <field name="HSN" type="String" label="Hsn" length="50" />
+    <field name="Advance" type="Decimal" label="Advance" />
+    <field name="Manager" type="String" label="Manager" length="500" />
+    <field name="ManagerID" type="Int32" label="Manager#" />
+  </fields>
+  <views>
+    <view id="grid1" type="Grid" commandId="command1" label="My Profile">
+      <headerText>$DefaultGridViewDescription</headerText>
+      <dataFields>
+        <dataField fieldName="UserName" />
+        <dataField fieldName="EmployeeNo" columns="15" />
+        <dataField fieldName="FullName" />
+        <dataField fieldName="DecPass" columns="50" />
+        <dataField fieldName="Email" />
+        <dataField fieldName="Contact_Number" columns="15" />
+        <dataField fieldName="Joining_Date" columns="10" />
+        <dataField fieldName="Emp_Position" columns="50" />
+        <dataField fieldName="Latitude" columns="15" />
+        <dataField fieldName="Longitude" columns="15" />
+        <dataField fieldName="CreatedBy" />
+        <dataField fieldName="CreatedDatetime" dataFormatString="t" columns="10" />
+        <dataField fieldName="UpdatedBy" />
+        <dataField fieldName="UpdatedDatetime" dataFormatString="t" columns="10" />
+        <dataField fieldName="FromDate" columns="10" />
+        <dataField fieldName="ToDate" columns="10" />
+        <dataField fieldName="DocType" columns="15" />
+        <dataField fieldName="IsActive" columns="15" />
+        <dataField fieldName="Photo" rows="5" />
+        <dataField fieldName="PhotoFileName" />
+        <dataField fieldName="PhotoContentType" />
+        <dataField fieldName="PhotoLength" columns="15" />
+        <dataField fieldName="UpdatePassYN" columns="15" />
+        <dataField fieldName="GroupID" columns="15" />
+        <dataField fieldName="RoleGroup_Name" />
+        <dataField fieldName="UID" columns="15" />
+        <dataField fieldName="TaskStatus" columns="50" />
+        <dataField fieldName="Current_Rating" columns="50" />
+        <dataField fieldName="Hourly_Rating" columns="15" />
+        <dataField fieldName="ProjID" columns="15" />
+        <dataField fieldName="Other_Expences" columns="15" />
+        <dataField fieldName="Customer_Name" />
+        <dataField fieldName="HSN" columns="50" />
+        <dataField fieldName="Advance" dataFormatString="c" columns="15" />
+        <dataField fieldName="Manager" />
+        <dataField fieldName="ManagerID" columns="15" />
+      </dataFields>
+    </view>
+    <view id="editForm1" type="Form" commandId="command1" label="Review My Profile">
+      <headerText>$DefaultEditViewDescription</headerText>
+      <categories>
+        <category id="c1" headerText="My Profile" flow="NewColumn">
+          <description><![CDATA[$DefaultEditDescription]]></description>
+          <dataFields>
+            <dataField fieldName="EmployeeNo" columns="15" />
+            <dataField fieldName="UserName" />
+            <dataField fieldName="FullName" />
+            <dataField fieldName="Password" />
+            <dataField fieldName="DecPass" columns="50" />
+            <dataField fieldName="Email" />
+            <dataField fieldName="Contact_Number" columns="15" />
+            <dataField fieldName="Joining_Date" columns="10" />
+            <dataField fieldName="Emp_Position" columns="50" />
+            <dataField fieldName="Latitude" columns="15" />
+            <dataField fieldName="Longitude" columns="15" />
+            <dataField fieldName="CreatedBy" />
+            <dataField fieldName="CreatedDatetime" dataFormatString="t" columns="10" />
+            <dataField fieldName="UpdatedBy" />
+            <dataField fieldName="UpdatedDatetime" dataFormatString="t" columns="10" />
+            <dataField fieldName="FromDate" columns="10" />
+            <dataField fieldName="ToDate" columns="10" />
+            <dataField fieldName="DocType" columns="15" />
+            <dataField fieldName="IsActive" columns="15" />
+            <dataField fieldName="Photo" rows="5" />
+            <dataField fieldName="PhotoFileName" />
+            <dataField fieldName="PhotoContentType" />
+            <dataField fieldName="PhotoLength" columns="15" />
+            <dataField fieldName="UpdatePassYN" columns="15" />
+            <dataField fieldName="GroupID" columns="15" />
+            <dataField fieldName="RoleGroup_Name" />
+            <dataField fieldName="OldPassword" />
+            <dataField fieldName="OldDecPassword" />
+            <dataField fieldName="UID" columns="15" />
+            <dataField fieldName="TaskStatus" columns="50" />
+            <dataField fieldName="Current_Rating" columns="50" />
+            <dataField fieldName="Hourly_Rating" columns="15" />
+            <dataField fieldName="ProjID" columns="15" />
+            <dataField fieldName="Other_Expences" columns="15" />
+            <dataField fieldName="Customer_Name" />
+            <dataField fieldName="HSN" columns="50" />
+            <dataField fieldName="Advance" dataFormatString="c" columns="15" />
+            <dataField fieldName="Manager" />
+            <dataField fieldName="ManagerID" columns="15" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+    <view id="createForm1" type="Form" commandId="command1" label="New My Profile">
+      <headerText>$DefaultCreateViewDescription</headerText>
+      <categories>
+        <category id="c1" headerText="New My Profile" flow="NewColumn">
+          <description><![CDATA[$DefaultNewDescription]]></description>
+          <dataFields>
+            <dataField fieldName="EmployeeNo" columns="15" />
+            <dataField fieldName="UserName" />
+            <dataField fieldName="FullName" />
+            <dataField fieldName="Password" />
+            <dataField fieldName="DecPass" columns="50" />
+            <dataField fieldName="Email" />
+            <dataField fieldName="Contact_Number" columns="15" />
+            <dataField fieldName="Joining_Date" columns="10" />
+            <dataField fieldName="Emp_Position" columns="50" />
+            <dataField fieldName="Latitude" columns="15" />
+            <dataField fieldName="Longitude" columns="15" />
+            <dataField fieldName="CreatedBy" />
+            <dataField fieldName="CreatedDatetime" dataFormatString="t" columns="10" />
+            <dataField fieldName="UpdatedBy" />
+            <dataField fieldName="UpdatedDatetime" dataFormatString="t" columns="10" />
+            <dataField fieldName="FromDate" columns="10" />
+            <dataField fieldName="ToDate" columns="10" />
+            <dataField fieldName="DocType" columns="15" />
+            <dataField fieldName="IsActive" columns="15" />
+            <dataField fieldName="Photo" rows="5" />
+            <dataField fieldName="PhotoFileName" />
+            <dataField fieldName="PhotoContentType" />
+            <dataField fieldName="PhotoLength" columns="15" />
+            <dataField fieldName="UpdatePassYN" columns="15" />
+            <dataField fieldName="GroupID" columns="15" />
+            <dataField fieldName="RoleGroup_Name" />
+            <dataField fieldName="OldPassword" />
+            <dataField fieldName="OldDecPassword" />
+            <dataField fieldName="UID" columns="15" />
+            <dataField fieldName="TaskStatus" columns="50" />
+            <dataField fieldName="Current_Rating" columns="50" />
+            <dataField fieldName="Hourly_Rating" columns="15" />
+            <dataField fieldName="ProjID" columns="15" />
+            <dataField fieldName="Other_Expences" columns="15" />
+            <dataField fieldName="Customer_Name" />
+            <dataField fieldName="HSN" columns="50" />
+            <dataField fieldName="Advance" dataFormatString="c" columns="15" />
+            <dataField fieldName="Manager" />
+            <dataField fieldName="ManagerID" columns="15" />
+          </dataFields>
+        </category>
+      </categories>
+    </view>
+  </views>
+  <actions>
+    <actionGroup id="ag1" scope="Grid">
+      <action id="a1" commandName="Select" commandArgument="editForm1" />
+      <action id="a2" commandName="Edit" />
+      <action id="a3" commandName="Delete" />
+      <action id="a6" />
+      <action id="a7" commandName="New" commandArgument="grid1" />
+      <action id="a8" commandName="Duplicate" commandArgument="createForm1" />
+    </actionGroup>
+    <actionGroup id="ag2" scope="Form">
+      <action id="a1" commandName="Edit" />
+      <action id="a2" commandName="Delete" />
+      <action id="a3" commandName="Cancel" />
+      <action id="a4" whenLastCommandName="Edit" commandName="Update" />
+      <action id="a5" whenLastCommandName="Edit" commandName="Delete" />
+      <action id="a6" whenLastCommandName="Edit" commandName="Cancel" />
+      <action id="a7" whenLastCommandName="New" commandName="Insert" />
+      <action id="a8" whenLastCommandName="New" commandName="Cancel" />
+      <action id="a9" whenLastCommandName="Duplicate" commandName="Insert" />
+      <action id="a10" whenLastCommandName="Duplicate" commandName="Cancel" />
+      <action id="a13" whenLastCommandName="Insert" whenView="createForm1" commandName="Select" commandArgument="editForm1" whenKeySelected="true" whenClientScript="this.hasDetails()" />
+    </actionGroup>
+    <actionGroup id="ag3" scope="ActionBar" headerText="New" flat="true">
+      <action id="a1" commandName="New" commandArgument="createForm1" cssClass="NewIcon" />
+    </actionGroup>
+    <actionGroup id="ag4" scope="ActionBar" headerText="Edit/Delete" flat="true">
+      <action id="a1" whenKeySelected="true" commandName="Edit" commandArgument="editForm1" cssClass="EditIcon" whenView="grid1" />
+      <action id="a2" whenKeySelected="true" commandName="Delete" cssClass="DeleteIcon" whenView="grid1" />
+    </actionGroup>
+    <actionGroup id="ag5" scope="ActionBar" headerText="Actions">
+      <action id="a1" commandName="ExportCsv" />
+      <action id="a2" />
+      <action id="a3" commandName="ExportRowset" />
+      <action id="a4" commandName="ExportRss" />
+    </actionGroup>
+    <actionGroup id="ag6" scope="ActionBar" headerText="Record">
+      <action id="a1" whenLastCommandName="Edit" commandName="Update" />
+      <action id="a2" whenLastCommandName="Edit" commandName="Cancel" />
+      <action id="a3" whenLastCommandName="New" commandName="Insert" />
+      <action id="a4" whenLastCommandName="New" commandName="Cancel" />
+    </actionGroup>
+    <actionGroup id="ag7" scope="ActionBar" headerText="Report">
+      <action id="a1" commandName="ReportAsPdf" />
+      <action id="a2" commandName="ReportAsImage" />
+      <action id="a3" commandName="ReportAsExcel" />
+      <action id="a4" commandName="ReportAsWord" />
+    </actionGroup>
+    <actionGroup id="ag8" scope="Row">
+      <action id="a4" whenLastCommandName="Edit" commandName="Update" />
+      <action id="a5" whenLastCommandName="Edit" commandName="Cancel" />
+      <action id="a6" whenLastCommandName="New" commandName="Insert" />
+      <action id="a7" whenLastCommandName="New" commandName="Cancel" />
+    </actionGroup>
+  </actions>
+  <businessRules>
+    <rule type="Sql" id="enableResultSet" commandName="Select" phase="Before"><![CDATA[set @BusinessRules_EnableResultSet = 1
+-- Enable caching of the result set. Duration is specified in seconds.
+-- set @BusinessRules_ResultSetCacheDuration = 30 ]]></rule>
+    <rule type="Sql" id="getData" commandName="Select" phase="Before"><![CDATA[select * from users;]]></rule>
+    <rule type="Sql" id="insert" commandName="Insert" phase="Before"><![CDATA[set @BusinessRules_PreventDefault = 1
+-- implement insert here]]></rule>
+    <rule type="Sql" id="update" commandName="Update" phase="Before"><![CDATA[set @BusinessRules_PreventDefault = 1
+-- implement update here]]></rule>
+    <rule type="Sql" id="delete" commandName="Delete" phase="Before"><![CDATA[set @BusinessRules_PreventDefault = 1
+-- implement delete here]]></rule>
+  </businessRules>
+</dataController>
